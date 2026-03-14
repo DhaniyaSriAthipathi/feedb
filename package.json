@@ -1,0 +1,20 @@
+{
+  "name": "agentcity-feedback-agent",
+  "version": "1.0.0",
+  "description": "Feedback Agent for evaluating AI-generated responses",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": ["ai", "feedback", "evaluation", "agentcity"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
